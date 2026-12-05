@@ -1,7 +1,8 @@
 # 🎭 CharacterBook
 
+
 <p align="center">
-  <img src="assets/iconapp.png" alt="CharacterBook icon" width="160">
+  <img src="assets/iconapp.png" alt="CharacterBook" width="160">
 </p>
 
 <h1 align="center">CharacterBook</h1>
@@ -14,28 +15,26 @@
   Create, customise, organise, and share your characters — all in one place.
 </p>
 
-CharacterBook is an application designed for tabletop RPG players and worldbuilders. It allows you to create detailed character profiles using flexible templates, organise characters into collections, manage races and notes, and export your creations into PDF and DOCX documents.
-
 <p align="center">
-&#x20; <a href="[https://play.google.com/store/apps/details?id=ru.maxgog.listcharacters](https://play.google.com/store/apps/details?id=ru.maxgog.listcharacters)">
-&#x20;   <img src="[https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white](https://img.shields.io/badge/Google_Play-414141?style=for-the-badge\&logo=google-play\&logoColor=white)" alt="Google Play">
-&#x20; </a>
-&#x20; <a href="[https://www.rustore.ru/catalog/app/ru.maxgog.listcharacters](https://www.rustore.ru/catalog/app/ru.maxgog.listcharacters)">
-&#x20;   <img src="[https://img.shields.io/badge/RuStore-0078D6?style=for-the-badge&logo=android&logoColor=white](https://img.shields.io/badge/RuStore-0078D6?style=for-the-badge\&logo=android\&logoColor=white)" alt="RuStore">
-&#x20; </a>
-&#x20; <a href="[https://apps.microsoft.com/detail/9NKV4DBQJW0S](https://apps.microsoft.com/detail/9NKV4DBQJW0S)">
-&#x20;   <img src="[https://img.shields.io/badge/Microsoft_Store-0078D6?style=for-the-badge&logo=microsoft&logoColor=white](https://img.shields.io/badge/Microsoft_Store-0078D6?style=for-the-badge\&logo=microsoft\&logoColor=white)" alt="Microsoft Store">
-&#x20; </a>
-&#x20; <a href="[https://github.com/MaxGog/characterbook/releases](https://github.com/MaxGog/characterbook/releases)">
-&#x20;   <img src="[https://img.shields.io/badge/GitHub_Releases-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub_Releases-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub Releases">
-&#x20; </a>
+  <a href="https://play.google.com/store/apps/details?id=ru.maxgog.listcharacters">
+    <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play">
+  </a>
+  <a href="https://www.rustore.ru/catalog/app/ru.maxgog.listcharacters">
+    <img src="https://img.shields.io/badge/RuStore-0078D6?style=for-the-badge&logo=android&logoColor=white" alt="RuStore">
+  </a>
+  <a href="https://apps.microsoft.com/detail/9NKV4DBQJW0S">
+    <img src="https://img.shields.io/badge/Microsoft_Store-0078D6?style=for-the-badge&logo=microsoft&logoColor=white" alt="Microsoft Store">
+  </a>
+  <a href="https://github.com/MaxGog/characterbook/releases">
+    <img src="https://img.shields.io/badge/GitHub_Releases-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Releases">
+  </a>
 </p>
 
 <p align="center">
-&#x20; <img src="[https://img.shields.io/badge/Flutter-3.50.0-02569B?style=flat&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-3.50.0-02569B?style=flat\&logo=flutter\&logoColor=white)" alt="Flutter">
-&#x20; <img src="[https://img.shields.io/badge/Dart-3.12+-0175C2?style=flat&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-3.12+-0175C2?style=flat\&logo=dart\&logoColor=white)" alt="Dart">
-&#x20; <img src="[https://img.shields.io/badge/Platforms-Android%20%7C%20Windows%20%7C%20macOS-success?style=flat](https://img.shields.io/badge/Platforms-Android%20%7C%20Windows%20%7C%20macOS-success?style=flat)" alt="Platforms">
-&#x20; <img src="[https://img.shields.io/badge/License-GPL--3.0-blue?style=flat](https://img.shields.io/badge/License-GPL--3.0-blue?style=flat)" alt="License">
+  <img src="https://img.shields.io/badge/Flutter-3.50.0-02569B?style=flat&logo=flutter&logoColor=white" alt="Flutter">
+  <img src="https://img.shields.io/badge/Dart-3.12+-0175C2?style=flat&logo=dart&logoColor=white" alt="Dart">
+  <img src="https://img.shields.io/badge/Platforms-Android%20%7C%20Windows%20%7C%20macOS-success?style=flat" alt="Platforms">
+  <img src="https://img.shields.io/badge/License-GPL--3.0-blue?style=flat" alt="License">
 </p>
 
 ---
@@ -194,7 +193,11 @@ See the [LICENSE](LICENSE) file for the full license text.
 
 If you find CharacterBook useful and would like to support its continued development, consider supporting the developer.
 
-<p align="center">   <a href="[https://boosty.to/maxupshur/donate](https://boosty.to/maxupshur/donate)">     <img src="[https://img.shields.io/badge/Support_on_Boosty-FF6B6B?style=for-the-badge&logo=heart&logoColor=white](https://img.shields.io/badge/Support_on_Boosty-FF6B6B?style=for-the-badge\&logo=heart\&logoColor=white)" alt="Support on Boosty">   </a> </p>
+<p align="center">
+  <a href="https://boosty.to/maxupshur/donate">
+    <img src="https://img.shields.io/badge/Support_on_Boosty-FF6B6B?style=for-the-badge&logo=heart&logoColor=white" alt="Support on Boosty">
+  </a>
+</p>
 
 Every contribution helps improve the project and bring new features to life.
 
